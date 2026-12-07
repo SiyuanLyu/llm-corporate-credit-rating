@@ -8,7 +8,7 @@
    "source_chars": 80000,
    "n_passages": 8,
    "selected_chars": 9600,
-   "overlap_with_step3_excerpt": 0.021,
+   "overlap_with_step3_excerpt": 0.022,
    "passages": [
     {
      "char_start": 11000,

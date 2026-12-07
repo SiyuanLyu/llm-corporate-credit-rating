@@ -65,7 +65,7 @@
    "source_chars": 8203,
    "n_passages": 5,
    "selected_chars": 6000,
-   "overlap_with_step3_excerpt": 0.584,
+   "overlap_with_step3_excerpt": 0.593,
    "passages": [
     {
      "char_start": 0,

@@ -138,14 +138,33 @@ def baseline_regions(text: str, head: int, mid: int):
     return [(0, head), (m0, m0 + mid)]
 
 
+def _union_len(intervals):
+    if not intervals:
+        return 0
+    intervals = sorted(intervals)
+    total, (s0, e0) = 0, intervals[0]
+    for s, e in intervals[1:]:
+        if s > e0:
+            total += e0 - s0
+            s0, e0 = s, e
+        else:
+            e0 = max(e0, e)
+    return total + (e0 - s0)
+
+
 def overlap_frac(picked, regions, text_len):
+    """Share of the picked text (counted as a union, so overlapping
+    chunks cannot double-count) that the baseline regions also cover."""
     if not picked or text_len == 0:
         return 0.0
-    covered = 0
-    for p in picked:
+    picked_iv = [(p["char_start"], p["char_end"]) for p in picked]
+    inter = []
+    for s, e in picked_iv:
         for r0, r1 in regions:
-            covered += max(0, min(p["char_end"], r1) - max(p["char_start"], r0))
-    return covered / sum(p["char_end"] - p["char_start"] for p in picked)
+            lo, hi = max(s, r0), min(e, r1)
+            if hi > lo:
+                inter.append((lo, hi))
+    return _union_len(inter) / _union_len(picked_iv)
 
 
 def main():
@@ -193,9 +212,17 @@ def main():
              f"- Mean Risk passages per firm: {stats.risk_passages.mean():.1f}",
              f"- Mean MD&A overlap with Step 3 excerpt: {stats.mda_overlap.mean():.2f}",
              f"- Mean Risk overlap with Step 3 excerpt: {stats.risk_overlap.mean():.2f}",
-             "", "Ratings for this arm are produced by the Step 3 runner once an API "
-             "key is provided (same schema, same verification). This step generates "
-             "NO ratings on its own.", "", stats.to_string(index=False)]
+             "", "Ratings for this arm were produced by the same runner as Step 3 "
+             "(same schema, same evidence verification) and live in "
+             "outputs/llm_ratings_rag.json; see outputs/comparison.md for the "
+             "head-to-head numbers. This step itself only builds the prompts.", "",
+             "| CIK | Company | Label | MD&A passages | Risk passages | "
+             "MD&A overlap | Risk overlap |",
+             "|---|---|---|---|---|---|---|"]
+    for _, r in stats.iterrows():
+        lines.append(f"| {r['cik']} | {r['name']} | {r['label']} | "
+                     f"{r['mda_passages']} | {r['risk_passages']} | "
+                     f"{r['mda_overlap']:.3f} | {r['risk_overlap']:.3f} |")
     (OUT / "rag_summary.md").write_text("\n".join(lines))
     print(f"done: {len(stats)} firms | mean MD&A overlap "
           f"{stats.mda_overlap.mean():.2f} | mean Risk overlap {stats.risk_overlap.mean():.2f}")
