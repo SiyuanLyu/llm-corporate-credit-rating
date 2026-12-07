@@ -11,7 +11,14 @@ deduplicated on (CIK, filing year).
 | Negative-word lexicon (Loughran-McDonald style) | 0.535 | 0.176 |
 | MD&A embeddings (MiniLM) + logistic | 0.659 | 0.330 |
 | Fusion: ratios + embeddings | 0.582 | 0.476 |
-| LLM zero-shot rating | not run yet — needs an API key; 34 versioned prompts are saved in outputs/llm_prompts/ | — |
+| LLM zero-shot rating (fixed excerpts, GPT-4o-mini) | 0.593* | 0.359 |
+| LLM zero-shot rating (RAG passages, GPT-4o-mini) | 0.581* | 0.234 |
+
+*LLM legs are zero-shot (nothing is fitted on the sample), so their AUC
+is computed directly from the issued 1-year PD estimates, not by LOOCV.
+Run in December 2026 from the saved versioned prompts: 68 calls, total
+cost about $0.04. Evidence quotes verified verbatim against the source
+filings: 63 of 68, with the 5 failures flagged automatically.
 
 ## Honest reading of these numbers
 - At n=34, NOTHING here is conclusive. Ratios and embeddings are in the
@@ -22,6 +29,10 @@ deduplicated on (CIK, filing year).
   industries and years, and a pre-bankruptcy 10-K is a late-stage
   document. Published studies with thousands of firms find text adds
   signal; whether it does here is exactly what the scale-up tests.
+- The LLM legs land between the lexicon and the embeddings: a zero-shot
+  LLM does not beat the ratio benchmark on this sample. Its PD estimates
+  are coarse (many firms at exactly 0.25) and uncalibrated, which caps
+  discrimination; its evidence discipline was stronger than its ranking.
 - Case quality is high (every event is the firm's own Item 1.03
   disclosure); control quality is mixed (a few matches are tiny or
   unrelated firms that share an SIC code — see corpus_index.csv).
