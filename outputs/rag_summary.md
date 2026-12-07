@@ -9,7 +9,6 @@ Overlap = share of selected characters that Step 3's fixed head+middle excerpt w
 - Mean MD&A overlap with Step 3 excerpt: 0.46
 - Mean Risk overlap with Step 3 excerpt: 0.42
 
-Ratings for this arm are produced by the Step 3 runner once an API key is provided (same schema, same verification). This step generates NO ratings on its own.
 
     cik                                name  label  mda_passages  risk_passages  mda_overlap  risk_overlap
  886158       20230930-DK-Butterfly-1, Inc.      1             4              5        1.000         0.000
