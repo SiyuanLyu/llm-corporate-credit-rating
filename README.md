@@ -69,7 +69,7 @@ pip install -r requirements.txt
 python src/00_build_corpus.py    # EDGAR is free; be patient, it's rate-limited
 python src/01_ratio_model.py
 python src/02_text_model.py
-python src/03_llm_rating.py      # dry-run without a key; real ratings with one (already run — see Results)
+python src/03_llm_rating.py      
 python src/04_evaluate.py
 ```
 
