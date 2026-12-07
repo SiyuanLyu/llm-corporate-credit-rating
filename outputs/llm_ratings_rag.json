@@ -1,0 +1,1056 @@
+[
+  {
+    "cik": 886158,
+    "filing_year": 2022,
+    "name": "20230930-DK-Butterfly-1, Inc.",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "Our actual results and future financial condition may differ materially from those expressed in any such forward-looking statements as a result of many factors.",
+        "general economic conditions including the recent supply chain disruptions, labor shortages, wage pressures, rising inflation and the ongoing military conflict between Russia and Ukraine"
+      ],
+      "key_risks": [
+        "Supply chain disruptions",
+        "Rising inflation"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2276,
+      "out": 117
+    },
+    "est_cost_usd": 0.0004
+  },
+  {
+    "cik": 47129,
+    "filing_year": 2020,
+    "name": "HERTZ CORP",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "Net income (loss) $ ( 45 )",
+        "There is a reasonable possibility that our unrecognized tax benefit liability will be adjusted within twelve months due to the expiration of a statute of limitations and/or resolution of examinations with taxing authorities."
+      ],
+      "key_risks": [
+        "Negative net income",
+        "Tax liability uncertainties"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2892,
+      "out": 110
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 1255474,
+    "filing_year": 2020,
+    "name": "Whiting Holdings LLC",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "We believe that we have sufficient liquidity and capital resources to execute our business plan over the next twelve months and for the foreseeable future.",
+        "As of December 31, 2019, we were in compliance with the covenants under the credit agreement."
+      ],
+      "key_risks": [
+        "Commodity price volatility",
+        "Debt repayment obligations"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3626,
+      "out": 112
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1310067,
+    "filing_year": 2018,
+    "name": "SEARS HOLDINGS CORP",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "CCC",
+      "pd_1y": 0.45,
+      "outlook": "negative",
+      "evidence": [
+        "We have incurred significant losses and experienced negative operating cash flows for the past several years.",
+        "We cannot predict whether our plans to enhance our financial flexibility and liquidity to fund our transformation will be successful."
+      ],
+      "key_risks": [
+        "Significant losses",
+        "Negative operating cash flows"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2676,
+      "out": 102
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 1004980,
+    "filing_year": 2018,
+    "name": "PG&E Corp",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "PG&E Corporation's and the Utility's operating cash flows will be negatively impacted resulting in additional financing needs.",
+        "The Utility's financial condition, results of operations, liquidity, and cash flows could be materially affected by potential losses resulting from the impact of the Northern California wildfires."
+      ],
+      "key_risks": [
+        "Wildfire-related liabilities",
+        "Negative cash flow impacts"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3868,
+      "out": 119
+    },
+    "est_cost_usd": 0.0007
+  },
+  {
+    "cik": 1282266,
+    "filing_year": 2018,
+    "name": "WINDSTREAM HOLDINGS, INC.",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "CCC",
+      "pd_1y": 0.45,
+      "outlook": "negative",
+      "evidence": [
+        "Net (loss) income $ (2,116.6 )",
+        "Accumulated deficit (2,512.2 )"
+      ],
+      "key_risks": [
+        "High accumulated deficit",
+        "Significant net losses"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 5318,
+      "out": 89
+    },
+    "est_cost_usd": 0.0009
+  },
+  {
+    "cik": 84129,
+    "filing_year": 2023,
+    "name": "NEW RITE AID, LLC",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.35,
+      "outlook": "negative",
+      "evidence": [
+        "We are highly leveraged. Our substantial indebtedness and limited cash flow could adversely affect our ability to service debt or obtain additional financing if necessary.",
+        "Our high level of indebtedness and limited cash flow will continue to restrict our operations."
+      ],
+      "key_risks": [
+        "High leverage",
+        "Ongoing litigation"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2945,
+      "out": 107
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 719739,
+    "filing_year": 2023,
+    "name": "SVB FINANCIAL GROUP",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "Continued strong capital, with all capital ratios considered 'well-capitalized' under banking regulations.",
+        "CET1 risk-based capital ratio of 12.05% and 15.26%."
+      ],
+      "key_risks": [
+        "Declining net income",
+        "High noninterest expense"
+      ],
+      "evidence_verified": [
+        true,
+        false
+      ]
+    },
+    "usage": {
+      "in": 3901,
+      "out": 105
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1813756,
+    "filing_year": 2023,
+    "name": "WeWork Inc.",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "management evaluated whether there are conditions and events, considered in aggregate, that raise substantial doubt about the Company's ability to continue as a going concern within one year",
+        "our losses and projected cash needs, combined with our current liquidity level, initially raised substantial doubt about the Company's ability to continue as a going concern."
+      ],
+      "key_risks": [
+        "substantial doubt about going concern",
+        "high debt obligations"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3265,
+      "out": 126
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1567892,
+    "filing_year": 2020,
+    "name": "Keenova Therapeutics plc",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "As of December 27, 2019, total debt principal was $5,422.8 million compared with $6,156.7 million as of December 28, 2018, with total debt reduction of $733.9 million during fiscal 2019.",
+        "However, we cannot guarantee that we will satisfy the conditions, and in such event, we could experience heightened risks related to short-term liquidity constraints, which could adversely affect our ability to fulfill our other financial obligations."
+      ],
+      "key_risks": [
+        "Short-term liquidity constraints",
+        "High debt levels"
+      ],
+      "evidence_verified": [
+        false,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3197,
+      "out": 162
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1326428,
+    "filing_year": 2016,
+    "name": "Pressburg, LLC",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "The prices of oil, natural gas and NGL have continued to be volatile in 2016.",
+        "if commodity prices continue to decline, the Company may have additional negative revisions which could have a material impact on its estimated quantities of oil, natural gas and NGL reserves."
+      ],
+      "key_risks": [
+        "Commodity price volatility",
+        "Negative revisions of reserves"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 1526,
+      "out": 118
+    },
+    "est_cost_usd": 0.0003
+  },
+  {
+    "cik": 1349436,
+    "filing_year": 2016,
+    "name": "SANDRIDGE ENERGY INC",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "D",
+      "pd_1y": 0.75,
+      "outlook": "negative",
+      "evidence": [
+        "management has concluded that there is substantial doubt regarding the Company's ability to continue as a going concern as it is currently structured.",
+        "the report of the Company's independent registered public accounting firm...contains an explanatory paragraph regarding the substantial doubt about the Company's ability to continue as a going concern."
+      ],
+      "key_risks": [
+        "substantial doubt about going concern",
+        "potential bankruptcy restructuring"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2836,
+      "out": 120
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 887921,
+    "filing_year": 2022,
+    "name": "REVLON INC /DE/",
+    "label": 1,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "less than expected levels of execution vis-\u00e0-vis its new product launches with its customers in one or more of its segments or regions",
+        "lower than expected operating revenues, cash on hand and/or funds available under the Amended 2016 Revolving Credit Facility"
+      ],
+      "key_risks": [
+        "execution risk on product launches",
+        "liquidity concerns"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 1799,
+      "out": 117
+    },
+    "est_cost_usd": 0.0003
+  },
+  {
+    "cik": 216085,
+    "filing_year": 2022,
+    "name": "HAVERTY FURNITURE COMPANIES INC",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "The COVID-19 pandemic has had, and will likely continue to have, a material effect on our business and results of operations.",
+        "The continuing pandemic and related economic uncertainty may result in prolonged disruption and volatility to our business."
+      ],
+      "key_risks": [
+        "Supply chain disruptions",
+        "COVID-19 impact on operations"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3332,
+      "out": 110
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 764478,
+    "filing_year": 2022,
+    "name": "BEST BUY CO INC",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "We are driven by our purpose to enrich lives through technology and our vision to personalize and humanize technology solutions for every stage of life.",
+        "Failure to effectively manage our costs could have a material adverse effect on our profitability."
+      ],
+      "key_risks": [
+        "Dependence on holiday season revenue",
+        "Cost management challenges"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3202,
+      "out": 109
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 1821159,
+    "filing_year": 2021,
+    "name": "EVgo Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "We have neither engaged in any operations nor generated any revenues to date.",
+        "We do not expect to generate any operating revenues until after the completion of our initial business combination."
+      ],
+      "key_risks": [
+        "No operating revenues",
+        "Dependence on business combination"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3471,
+      "out": 98
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1070412,
+    "filing_year": 2020,
+    "name": "CNX Resources Corp",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "CNX believes that cash generated from operations, asset sales and the Company's borrowing capacity will be sufficient to meet the Company's working capital requirements, anticipated capital expenditures (other than major acquisitions), scheduled debt payments, anticipated dividend payments and to provide required letters of credit for the next fiscal year.",
+        "Nevertheless, the ability of CNX to satisfy its working capital requirements, to service its debt obligations, to fund planned capital expenditures, or to pay dividends will depend upon future operating performance, which will be affected by prevailing economic conditions in the natural gas industry and other financial and business factors, some of which are beyond CNX's control."
+      ],
+      "key_risks": [
+        "Dependence on natural gas industry conditions",
+        "Potential impairment of intangible assets"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3296,
+      "out": 192
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1631463,
+    "filing_year": 2020,
+    "name": "Barrel Energy Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "D",
+      "pd_1y": 0.9,
+      "outlook": "negative",
+      "evidence": [
+        "The Company had no revenue for the years ended September 30, 2019 and 2018.",
+        "As of September 30, 2019, the Company had current assets of zero."
+      ],
+      "key_risks": [
+        "Negative working capital",
+        "Significant accumulated deficit"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2390,
+      "out": 103
+    },
+    "est_cost_usd": 0.0004
+  },
+  {
+    "cik": 28917,
+    "filing_year": 2018,
+    "name": "DILLARD'S, INC.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "Actual future performance, outcomes and results may differ materially from those expressed in forward-looking statements made by the Company and its management as a result of a number of risks, uncertainties and assumptions.",
+        "Representative examples of those factors include (without limitation) general retail industry conditions and macro-economic conditions; economic and weather conditions for regions in which the Company's stores are located and the effect of these factors on the buying patterns of the Company's customers."
+      ],
+      "key_risks": [
+        "General retail industry conditions",
+        "Economic and weather conditions"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2278,
+      "out": 149
+    },
+    "est_cost_usd": 0.0004
+  },
+  {
+    "cik": 18654,
+    "filing_year": 2018,
+    "name": "Ameren Illinois Co",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "The working capital deficit as of December 31, 2017, was primarily the result of current maturities of long-term debt and our decision to finance our businesses with lower-cost commercial paper issuances.",
+        "Failure to obtain adequate rates or regulatory approvals in a timely manner; failure to obtain necessary licenses or permits from regulatory authorities; the impact of new or modified laws, regulations, standards, interpretations, or other legal requirements could adversely affect our results of operations, financial position, and liquidity."
+      ],
+      "key_risks": [
+        "Regulatory approval delays",
+        "Working capital deficit"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3275,
+      "out": 161
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 811156,
+    "filing_year": 2018,
+    "name": "CMS ENERGY CORP",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "A",
+      "pd_1y": 0.1,
+      "outlook": "stable",
+      "evidence": [
+        "Consumers expects to make significant expenditures on infrastructure upgrades and replacements and electric supply projects from 2018 through 2027.",
+        "This rate-base growth, together with cost-control initiatives, should allow Consumers to maintain sustainable customer base rate increases (excluding PSCR and GCR charges) at or below the rate of inflation."
+      ],
+      "key_risks": [
+        "Regulatory changes",
+        "Weather dependency"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3242,
+      "out": 124
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1051512,
+    "filing_year": 2018,
+    "name": "TELEPHONE & DATA SYSTEMS INC /DE/",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "TDS' credit rating currently is sub-investment grade.",
+        "TDS has incurred negative free cash flow (defined as Cash flows from operating activities less Cash paid for additions to property, plant and equipment) at times in the past and this will occur in the future if operating results do not improve or capital expenditures are not reduced."
+      ],
+      "key_risks": [
+        "sub-investment grade credit rating",
+        "negative free cash flow"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3460,
+      "out": 132
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1304492,
+    "filing_year": 2018,
+    "name": "Anterix Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "Net cash used by operating activities was approximately $22.0 million in Fiscal 2018.",
+        "We had cash and cash equivalents of $98.3 million."
+      ],
+      "key_risks": [
+        "High operating losses",
+        "Concentration of accounts receivable"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 4049,
+      "out": 98
+    },
+    "est_cost_usd": 0.0007
+  },
+  {
+    "cik": 1040130,
+    "filing_year": 2023,
+    "name": "PETMED EXPRESS INC",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "We cannot assure you that we will not be the subject of administrative complaints in the future.",
+        "If we were unable to maintain our license as a community pharmacy in the State of Florida, our ability to continue to sell prescription medications and to continue our business as it is presently conducted could be in jeopardy."
+      ],
+      "key_risks": [
+        "Regulatory compliance issues",
+        "Cybersecurity vulnerabilities"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3085,
+      "out": 124
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 715579,
+    "filing_year": 2023,
+    "name": "ACNB CORP",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "A",
+      "pd_1y": 0.05,
+      "outlook": "stable",
+      "evidence": [
+        "\"the provision for loan losses of $0 for 2022 and the provision for loan losses of $50,000 for 2021, was a result of an analysis and the measurement of the adequacy of the allowance for loan losses at each period.\"",
+        "\"the current level of the allowance for loan losses is adequate.\""
+      ],
+      "key_risks": [
+        "Commercial loan risk",
+        "Economic conditions impact"
+      ],
+      "evidence_verified": [
+        false,
+        false
+      ]
+    },
+    "usage": {
+      "in": 3247,
+      "out": 128
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1462120,
+    "filing_year": 2023,
+    "name": "Live Oak Bancshares, Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BBB",
+      "pd_1y": 0.15,
+      "outlook": "stable",
+      "evidence": [
+        "The Company reported net income of $176.2 million, or $3.92 per diluted share, for 2022 compared to $167.0 million, or $3.71 per diluted share, for 2021.",
+        "Provision for loan and lease credit losses increased $25.7 million, or 169.2%, to $40.9 million for 2022, compared to $15.2 million for 2021."
+      ],
+      "key_risks": [
+        "Increased provision for credit losses",
+        "Rising cost of funds"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3098,
+      "out": 158
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1666291,
+    "filing_year": 2023,
+    "name": "Claros Mortgage Trust, Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "Our ability to finance certain of these unencumbered loans is subject to pledging additional collateral that is subsequently approved by our financing counterparty.",
+        "During the year ended December 31, 2022, we recorded a net provision of $ 84.4 million for current expected credit losses."
+      ],
+      "key_risks": [
+        "High leverage ratios",
+        "Increased credit loss provisions"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 4040,
+      "out": 124
+    },
+    "est_cost_usd": 0.0007
+  },
+  {
+    "cik": 1680132,
+    "filing_year": 2023,
+    "name": "CANNABIS SUISSE CORP.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "D",
+      "pd_1y": 0.85,
+      "outlook": "negative",
+      "evidence": [
+        "there is substantial doubt we can continue as an ongoing business for the next twelve months unless we obtain additional capital.",
+        "In the event this source of funding ceases before we are able to sustainably increase our business operations there is substantial doubt as to the Company's ability to continue as an ongoing enterprise."
+      ],
+      "key_risks": [
+        "Limited operations",
+        "Lack of operating funds"
+      ],
+      "evidence_verified": [
+        false,
+        true
+      ]
+    },
+    "usage": {
+      "in": 1701,
+      "out": 121
+    },
+    "est_cost_usd": 0.0003
+  },
+  {
+    "cik": 1430306,
+    "filing_year": 2020,
+    "name": "Tonix Pharmaceuticals Holding Corp.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "CCC",
+      "pd_1y": 0.5,
+      "outlook": "negative",
+      "evidence": [
+        "we do not have enough resources to meet our operating requirements for the one-year period from the date of filing of this Form 10-K.",
+        "These factors raise substantial doubt about our ability to continue as a going concern for the one year period from the date of filing of this Form 10-K."
+      ],
+      "key_risks": [
+        "negative cash flows from operations",
+        "uncertainty in product development"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3430,
+      "out": 127
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1498382,
+    "filing_year": 2020,
+    "name": "TuHURA Biosciences, Inc./NV",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "For the year ended June 30, 2020, we reported a loss of $9,125,916, and a negative cash flow from operations of $7,927,516.",
+        "We are in the clinical stage and have not generated any revenues to-date."
+      ],
+      "key_risks": [
+        "Substantial doubt about going concern",
+        "Dependence on future funding"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3745,
+      "out": 122
+    },
+    "est_cost_usd": 0.0006
+  },
+  {
+    "cik": 1070412,
+    "filing_year": 2016,
+    "name": "CNX Resources Corp",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "The $833 million increase in the period-to-period comparison was made up of the following items: Impairment of Exploration and Production Properties $829 million.",
+        "Throughout the first six months of 2015, spot prices and forward curves for natural gas continued to decline from December 31, 2014 prices, which together with other macro-economic factors in the exploration and production industry were deemed indicators of impairment for all of the Company's natural gas assets."
+      ],
+      "key_risks": [
+        "High impairment charges",
+        "Declining natural gas prices"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2568,
+      "out": 154
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 1631463,
+    "filing_year": 2016,
+    "name": "Barrel Energy Inc.",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "CCC",
+      "pd_1y": 0.5,
+      "outlook": "negative",
+      "evidence": [
+        "The Company had no revenue for the years ended September 30, 2016 and 2015.",
+        "As of September 30, 2016, the Company had an accumulative deficit of $107,372 and $300 in cash."
+      ],
+      "key_risks": [
+        "No revenue generation",
+        "High accumulated deficit"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 832,
+      "out": 112
+    },
+    "est_cost_usd": 0.0002
+  },
+  {
+    "cik": 1652561,
+    "filing_year": 2022,
+    "name": "DSwiss Inc",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "BB",
+      "pd_1y": 0.25,
+      "outlook": "stable",
+      "evidence": [
+        "As of December 31, 2021, we had working capital deficit of $10,674 consisting of cash and cash equivalent of $234,546.",
+        "The revenues generated from our current business operations alone was sufficient to fund our operations or planned growth."
+      ],
+      "key_risks": [
+        "Working capital deficit",
+        "Dependence on external financing"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 2852,
+      "out": 116
+    },
+    "est_cost_usd": 0.0005
+  },
+  {
+    "cik": 1840199,
+    "filing_year": 2022,
+    "name": "Waldencast plc",
+    "label": 0,
+    "prompt_version": "v1.0-rag",
+    "status": "ok",
+    "model": "gpt-4o-mini",
+    "rating": {
+      "rating": "B",
+      "pd_1y": 0.25,
+      "outlook": "negative",
+      "evidence": [
+        "We do not believe, however, that the fiduciary duties or contractual obligations of our directors or officers will materially affect our ability to identify and pursue Business Combination opportunities or complete our initial Business Combination.",
+        "If the Company does not complete a Business Combination within the Combination Period, the proceeds from the sale of the Private Placement Warrants held in the Trust Account will be used to fund the redemption of the Public Shares."
+      ],
+      "key_risks": [
+        "Dependence on Business Combination",
+        "Potential conflicts of interest"
+      ],
+      "evidence_verified": [
+        true,
+        true
+      ]
+    },
+    "usage": {
+      "in": 3531,
+      "out": 147
+    },
+    "est_cost_usd": 0.0006
+  }
+]

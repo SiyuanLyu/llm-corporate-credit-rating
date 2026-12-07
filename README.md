@@ -23,11 +23,36 @@ use one.
 - **Legs**: (1) Altman-style ratio logistic; (2) Loughran-McDonald-style
   negative-word lexicon; (3) MD&A sentence-embeddings + logistic;
   (4) LLM zero-shot rating with structured JSON output and
-  verbatim-evidence requirements; (5) fusion of ratios + text.
-- **Evaluation**: leave-one-out CV (small-n honest), AUC / KS.
+  verbatim-evidence requirements, in two variants — fixed MD&A/Risk
+  Factors excerpts, and RAG (TF-IDF-retrieved passages); (5) fusion of
+  ratios + text.
+- **Evaluation**: leave-one-out CV (small-n honest), AUC / KS. The LLM
+  legs are zero-shot (no fitting on the sample), so their AUC is computed
+  directly from the issued 1-year PD estimates.
 - **LLM governance**: versioned prompts saved per firm, evidence quotes
   programmatically verified against the source text, per-call token and
   cost logging, no-key dry-run mode that fabricates nothing.
+
+## Results (34 firms: 13 cases, 21 controls)
+
+| Model | AUC | KS |
+|---|---|---|
+| Ratio logistic (financials only) | 0.681 | 0.476 |
+| MD&A embeddings (text, ML) | 0.659 | 0.330 |
+| LLM zero-shot rating (fixed excerpts) | 0.593 | 0.359 |
+| LLM zero-shot rating (RAG passages) | 0.581 | 0.234 |
+| Fusion: ratios + embeddings | 0.582 | 0.476 |
+| Negative-word lexicon (text, simple) | 0.535 | 0.176 |
+
+The honest headline: on this sample, neither text nor a zero-shot LLM
+beats the ratio benchmark, and fusing text with ratios makes things
+worse (small-n overfitting). The LLM's PD estimates are coarse — many
+firms receive the same 0.25 — and were never calibrated, which caps
+discrimination. Its evidence discipline held up better than its
+ranking: 63 of 68 evidence quotes verified verbatim against the source
+filings, with the 5 failures flagged automatically rather than silently
+accepted. Full table: `outputs/comparison.md`. LLM run: GPT-4o-mini,
+temperature 0, 68 calls, total cost ≈ $0.04 (December 2026).
 
 ## Pipeline
 | Script | What it does |
@@ -44,7 +69,7 @@ pip install -r requirements.txt
 python src/00_build_corpus.py    # EDGAR is free; be patient, it's rate-limited
 python src/01_ratio_model.py
 python src/02_text_model.py
-python src/03_llm_rating.py      # dry-run without a key; real ratings with one
+python src/03_llm_rating.py      # dry-run without a key; real ratings with one (already run — see Results)
 python src/04_evaluate.py
 ```
 

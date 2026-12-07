@@ -47,24 +47,38 @@ def main() -> None:
                       ("MD&A embeddings (text, ML)", "pred_text")]:
         rows.append((name, roc_auc_score(y, df[col]), ks_statistic(y, df[col])))
 
-    # LLM leg, if it has actually run
-    llm_path = OUT / "llm_ratings.json"
+    # LLM legs, if they have actually run. Ratings are keyed by sample_id
+    # (cik_filing_year): the same firm can appear twice with different
+    # filing years, so keying by cik alone would conflate samples.
+    def llm_leg(path):
+        if not path.exists():
+            return None
+        entries = [e for e in json.loads(path.read_text())
+                   if e.get("status") == "ok"]
+        if not entries:
+            return None
+        by_sample = {f"{e['cik']}_{e['filing_year']}": e for e in entries}
+        sub = df[df["sample_id"].isin(by_sample)]
+        p = np.array([by_sample[s]["rating"]["pd_1y"] for s in sub["sample_id"]])
+        ev = [v for e in entries
+              for v in e["rating"].get("evidence_verified", [])]
+        return (roc_auc_score(sub["label"], p),
+                ks_statistic(sub["label"].to_numpy(), p),
+                len(entries), (sum(ev), len(ev)))
+
     llm_note = "not run (no API key yet)"
-    if llm_path.exists():
-        llm = {e["cik"]: e for e in json.loads(llm_path.read_text())}
-        ok = {c: e for c, e in llm.items() if e.get("status") == "ok"}
-        if ok:
-            sub = df[df["cik"].isin(ok)]
-            p = np.array([ok[c]["rating"]["pd_1y"] for c in sub["cik"]])
-            rows.append(("LLM zero-shot rating (10-K reader)",
-                         roc_auc_score(sub["label"], p),
-                         ks_statistic(sub["label"].to_numpy(), p)))
-            llm_note = f"ran on {len(ok)} firms"
-            ev = [v for e in ok.values()
-                  for v in e["rating"].get("evidence_verified", [])]
-            if ev:
-                llm_note += (f"; evidence quotes verified against source: "
-                             f"{sum(ev)}/{len(ev)}")
+    main_leg = llm_leg(OUT / "llm_ratings.json")
+    if main_leg:
+        auc_, ks_, n_, (ev_ok, ev_n) = main_leg
+        rows.append(("LLM zero-shot rating (10-K reader)", auc_, ks_))
+        llm_note = f"ran on {n_} samples"
+        if ev_n:
+            llm_note += (f"; evidence quotes verified against source: "
+                         f"{ev_ok}/{ev_n}")
+    rag_leg = llm_leg(OUT / "llm_ratings_rag.json")
+    if rag_leg:
+        rows.append(("LLM zero-shot rating (RAG passages)",
+                     rag_leg[0], rag_leg[1]))
 
     # Fusion: ratios + text
     X = df[["pred_ratio", "pred_text"]].to_numpy()

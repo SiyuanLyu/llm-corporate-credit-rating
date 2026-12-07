@@ -107,8 +107,8 @@ def main() -> None:
         (OUT / "llm_prompts" / f"{cik}_{fy}.txt").write_text(
             f"# prompt {PROMPT_VERSION} | provider {provider} | model "
             f"{MODELS.get(provider, 'n/a')}\n\n" + prompt)
-        entry = {"cik": cik, "name": r["name"], "label": int(r["label"]),
-                 "prompt_version": PROMPT_VERSION}
+        entry = {"cik": cik, "filing_year": fy, "name": r["name"],
+                 "label": int(r["label"]), "prompt_version": PROMPT_VERSION}
         if provider is None:
             entry["status"] = "not_run_no_api_key"
         else:
